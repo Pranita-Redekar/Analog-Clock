@@ -7,7 +7,7 @@
   font-family: "Poppins", sans-serif;
 }
 :root {
-  --primary-color: #f6f7fb;
+  --primary-color: #c7c7ca;
   --white-color: #fff;
   --black-color: #18191a;
   --red-color: #e74c3c;
@@ -20,7 +20,7 @@ body {
   background: var(--primary-color);
 }
 body.dark {
-  --primary-color: #242526;
+  --primary-color: #3f4041;
   --white-color: #18191a;
   --black-color: #fff;
   --red-color: #e74c3c;
