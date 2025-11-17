@@ -1,1 +1,1 @@
-# This is a progrem for Analog Clock
+# This is a program for Analog Clock
